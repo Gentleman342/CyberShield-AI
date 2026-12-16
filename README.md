@@ -163,13 +163,3 @@ single-seed results; not a substitute for human moderation.
 Pretrained embeddings (GloVe/fastText) or a small Transformer; character-level/sub-word features for misspellings; probability calibration;
 multi-seed runs with confidence intervals; fairness/bias audit on identity terms; conversation-level context for real cyberbullying;
 explainability (word-level attributions); model quantisation for faster CPU inference.
-
-## 15. Interview talking points
-- **Why multi-label?** Labels co-occur; 6 sigmoids + BCE model each independently, unlike softmax.
-- **Why not accuracy?** Heavy imbalance; "always clean" scores high. Use per-label F1/PR-AUC.
-- **Why per-label thresholds?** Calibration differs by label; tuned on validation, evaluated once on test (no leakage).
-- **Why BiLSTM?** Order and two-sided context; LSTM gates help long-range dependencies.
-- **Imbalance handling?** Softened positive-class weights in the loss + threshold tuning.
-- **Leakage controls?** Tokenizer fit on train only, disjoint splits, test untouched until final report.
-- **Why a baseline?** TF-IDF + LogReg is strong for keyword-driven toxicity; the BiLSTM must justify its cost.
-- **Toxicity vs cyberbullying?** See the note at the top.
