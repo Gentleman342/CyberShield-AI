@@ -137,7 +137,8 @@ The model is loaded once with `st.cache_resource` and never retrained at start-u
 **Single comment analysis** and **batch analysis**
 
 ![Single comment analysis](docs/screenshots/single_comment.png)
-![Batch analysis](docs/screenshots/batch_analysis.png)
+![Batch analysis: upload and choose column](docs/screenshots/batch_upload.png)
+![Batch analysis: results and download](docs/screenshots/batch_analysis.png)
 
 **Model performance**
 
