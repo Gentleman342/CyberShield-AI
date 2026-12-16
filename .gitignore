@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+# Dataset is NOT redistributed (Kaggle competition rules)
+data/raw/*.csv
+data/processed/*
+!data/processed/README.md
+# Generated artifacts
+models/*
+!models/README.md
+outputs/plots/*
+outputs/reports/*
+outputs/predictions/*
+!outputs/*/README.md
+.DS_Store
